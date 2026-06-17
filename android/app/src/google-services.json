@@ -1,0 +1,126 @@
+{
+  "project_info": {
+    "project_number": "39308478235",
+    "project_id": "xspotgo",
+    "storage_bucket": "xspotgo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:39308478235:android:175994534ab11951dbf5be",
+        "android_client_info": {
+          "package_name": "com.xspotgo.rider"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "39308478235-q1md50e34mlhsuqkoa3q276f517tg9ch.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2T1t1mPG0w3dUl97GXKeJFusLD17g0cw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "39308478235-q1md50e34mlhsuqkoa3q276f517tg9ch.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "39308478235-eallrdutmr9s3vjbieo9041765htor4l.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.xspotgo.xspotgo"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:39308478235:android:241bef5a0864ce86dbf5be",
+        "android_client_info": {
+          "package_name": "com.xspotgo.seller"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "39308478235-q1md50e34mlhsuqkoa3q276f517tg9ch.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2T1t1mPG0w3dUl97GXKeJFusLD17g0cw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "39308478235-q1md50e34mlhsuqkoa3q276f517tg9ch.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "39308478235-eallrdutmr9s3vjbieo9041765htor4l.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.xspotgo.xspotgo"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:39308478235:android:63089025be7de16cdbf5be",
+        "android_client_info": {
+          "package_name": "com.xspotgo.xspotgo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "39308478235-u1dl4i08sgv9ahps8mtsf9g0rmdrj507.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.xspotgo.xspotgo",
+            "certificate_hash": "0c3b4f1d06f021d4c66e3f3598cff4cdcf796e75"
+          }
+        },
+        {
+          "client_id": "39308478235-q1md50e34mlhsuqkoa3q276f517tg9ch.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2T1t1mPG0w3dUl97GXKeJFusLD17g0cw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "39308478235-q1md50e34mlhsuqkoa3q276f517tg9ch.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "39308478235-eallrdutmr9s3vjbieo9041765htor4l.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.xspotgo.xspotgo"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
